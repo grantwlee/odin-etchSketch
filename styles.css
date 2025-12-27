@@ -1,0 +1,18 @@
+#container{
+    width: 960px;
+    height: 960px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.square{
+    flex: 0 0 auto;
+}
+
+.hovered{
+    background-color: gray;
+}
+
+#reset{
+    margin: 10px;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <button id="reset">New Grid </button>
+    <div id="container">
+
+    </div>
+
+    <script>
+        const container = document.getElementById('container');
+
+        for (let i=0; i<256; i++){
+            const square = document.createElement('div')
+            square.classList.add('square')
+
+            //defines each square dimensions so that it fills the entire 960px space
+            square.style.height = `${960/16}px`
+            square.style.width = `${960/16}px`
+
+            square.addEventListener('mouseover', () =>{
+                // square.classList.add('hovered')
+                square.style.backgroundColor = `rgb(${Math.random()*255}, ${Math.random()*255}, ${Math.random()*255})`
+            })
+
+            container.appendChild(square)
+
+        }
+    </script>
+</body>
+</html>
